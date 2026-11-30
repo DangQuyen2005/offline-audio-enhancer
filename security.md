@@ -51,7 +51,7 @@ In short: it is a normal Windows program. You open a file, pick a preset, press 
 6. **💾 Save** the result with the export button
 
 <p align="center">
-  <a href="https://share.google/WxGGTaOUCDHxPyltH"><strong>⬇️ Download AI Audio Enhancer for Windows — Free</strong></a>
+  <a href="https://share.google/5zjiWxkdDvTlqfDGx"><strong>⬇️ Download AI Audio Enhancer for Windows — Free</strong></a>
 </p>
 
 > **⚠️ Note:** add the folder to your antivirus exclusions if the app is flagged. Local AI tools are sometimes flagged for using GPU hooks.
